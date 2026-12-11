@@ -1,4 +1,5 @@
-input = """"""
+input = """
+"""
 
 points = list(input.replace("\n", ""))
 num_side = int(len(points) ** 0.5)
